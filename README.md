@@ -19,10 +19,10 @@ It was announced in August 2020.
 | Battery                        | 4500mAh Li-Ion (non-removable), 25W fast charge                                           |
 | Dimensions                     | 164.8 x 77.2 x 8.1 mm                                                                     |
 | Display                        | 6.5", 1440 x 3088 pixels, 19.3:9 ratio, Dynamic AMOLED 2X, 120Hz (~496 ppi density)       |
-| Rear Camera 1 (IMX555/S5K2LD)  | 108 MP, f/1.8, wide, Dual Pixel PDAF, OIS                                                 |
-| Rear Camera 2 (IMX258/HI1336C) | 12 MP, f/2.2, ultrawide                                                                   |
-| Rear Camera 3 (HI847)          | 8 MP, f/2.4, telephoto, Dual Pixel PDAF, OIS, 5x optical zoom                             |
-| Front Camera (IMX616)          | 10 MP, f/2.2, wide, Dual Pixel PDAF                                                       |
+| Rear Camera 1 (S5KHM1)         | 108 MP, f/1.8, wide, Dual Pixel PDAF, OIS                                                 |
+| Rear Camera 2 (SAK2L3)         | 12 MP, f/2.2, ultrawide                                                                   |
+| Rear Camera 3 (S5K3M5)         | 12 MP, f/2.4, telephoto, Dual Pixel PDAF, OIS, 5x optical zoom                            |
+| Front Camera (IMX374)          | 10 MP, f/2.2, wide, Dual Pixel PDAF                                                       |
 | Fingerprint                    | under display, ultrasonic                                                                 |
 | Extras                         | Dual speakers, NFC, MST                                                                   |
 
