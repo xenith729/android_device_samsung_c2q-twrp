@@ -49,7 +49,9 @@ BOARD_KERNEL_CMDLINE := \
     swiotlb=2048 \
     printk.devkmsg=on \
     firmware_class.path=/vendor/firmware_mnt/image \
-    loop.max_part=7
+    loop.max_part=7 \
+    msm_ss.restart_level=1 \
+    panic=0
 
 BOARD_KERNEL_BASE := 0x00000000
 BOARD_KERNEL_PAGESIZE := 4096
@@ -106,7 +108,6 @@ BOARD_VENDORIMAGE_FILE_SYSTEM_TYPE := ext4
 TARGET_COPY_OUT_VENDOR := vendor
 
 # Encryption
-BOARD_USES_QCOM_FBE_DECRYPTION := true
 BOARD_USES_METADATA_PARTITION := true
 
 # Recovery
@@ -118,6 +119,7 @@ RECOVERY_SDCARD_ON_DATA := true
 TARGET_USES_MKE2FS := true
 
 # TWRP specific build flags
+TW_MAINTAINER := Xenith
 TW_THEME := portrait_hdpi
 TW_SCREEN_BLANK_ON_BOOT := true
 TW_INPUT_BLACKLIST := "hbtp_vm"
@@ -133,13 +135,13 @@ TARGET_RECOVERY_QCOM_RTC_FIX := true
 TW_BACKUP_EXCLUSIONS := /data/fonts
 TW_EXTRA_LANGUAGES := true
 TW_EXCLUDE_DEFAULT_USB_INIT := true
-TW_INCLUDE_CRYPTO := true
+TW_INCLUDE_CRYPTO := false
 TW_NO_EXFAT_FUSE := true
 TW_INCLUDE_NTFS_3G := true
 TW_INCLUDE_LPDUMP := true
 TW_INCLUDE_LPTOOLS := true
 TW_FRAMERATE := 120
-TW_USE_SAMSUNG_HAPTICS := true
+TW_EXCLUDE_APEX := true
 
 # TWRP Configuration: Logd
 TWRP_INCLUDE_LOGCAT := true
