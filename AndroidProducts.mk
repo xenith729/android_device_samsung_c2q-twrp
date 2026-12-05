@@ -6,7 +6,7 @@
 #
 
 PRODUCT_MAKEFILES := \
-    $(LOCAL_DIR)/twrp_r8q.mk
+    $(LOCAL_DIR)/twrp_c2q.mk
 
 COMMON_LUNCH_CHOICES := \
-    twrp_r8q-eng
+    twrp_c2q-eng
