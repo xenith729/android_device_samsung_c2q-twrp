@@ -43,3 +43,6 @@ odm                 /odm         erofs       ro                                 
 
 # USB-OTG Points
 /usb-otg	        vfat		 /dev/block/sde1	/dev/block/sde			     flags=display="USB-OTG";storage;wipeingui;removable
+
+# External SD Card Points
+/external_sd        vfat      /dev/block/mmcblk0p1 /dev/block/mmcblk0          flags=display="External SD Card";storage;wipeingui;removable;
