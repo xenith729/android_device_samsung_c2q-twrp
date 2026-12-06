@@ -16,7 +16,7 @@
 
 # ETC Moint Point
 /cache              ext4         /dev/block/bootdevice/by-name/cache
-/efs                ext4         /dev/block/bootdevice/by-name/efs               flags=display="EFS";backup=1
+/mnt/vendor/efs     ext4         /dev/block/bootdevice/by-name/efs               flags=display="EFS";backup=1
 /sec_efs            ext4         /dev/block/bootdevice/by-name/sec_efs           flags=display="Sec EFS";backup=1
 
 /omr		        ext4		/dev/block/bootdevice/by-name/omr		         flags=wipeingui;display="OMR"
@@ -26,7 +26,7 @@
 /optics_image     	emmc		/dev/block/bootdevice/by-name/optics	       	 flags=backup=1;flashimg=1;display="Optics Image"
 /prism_image	    emmc		/dev/block/bootdevice/by-name/prism		         flags=backup=1;flashimg=1;display="Prism Image"
 
-/persist            ext4         /dev/block/bootdevice/by-name/persist           flags=fsflags=ro;display="Persist"
+/mnt/vendor/persist ext4         /dev/block/bootdevice/by-name/persist           flags=display="Persist";backup=1
 
 # Samsung ODE
 /keydata            ext4         /dev/block/bootdevice/by-name/keydata           flags=display="Keydata";wipeingui
