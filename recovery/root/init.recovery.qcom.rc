@@ -27,15 +27,12 @@
 
 import /init.recovery.qcom_decrypt.rc
 
-on early-init
-    mkdir /mnt/vendor/persist
-    mkdir /mnt/vendor/efs
-    mkdir /mnt/vendor/spunvm
-
 on fs
     wait /dev/block/platform/soc/${ro.boot.bootdevice}
     symlink /dev/block/platform/soc/${ro.boot.bootdevice} /dev/block/bootdevice
-
+    
+    export ANDROID_ROOT /system_root
+    
     # Mount firmware
     mkdir /vendor/firmware_mnt
     mount ext4 /dev/block/bootdevice/by-name/persist /mnt/vendor/persist rw
