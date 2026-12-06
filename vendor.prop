@@ -11,3 +11,5 @@ ro.crypto.volume.options=::v2
 
 # USB
 vendor.usb.use_ffs_mtp=1
+vendor.usb.controller=a600000.dwc3
+ro.boot.usbcontroller=a600000.dwc3

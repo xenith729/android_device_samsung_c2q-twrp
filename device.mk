@@ -27,6 +27,17 @@ PRODUCT_PACKAGES += \
     qcom_decrypt \
     qcom_decrypt_fbe
 
+# Enable NTFS/exFAT support
+PRODUCT_PACKAGES += \
+    mount.exfat \
+    fsck.exfat \
+    ntfs-3g
+
+# Boot HALs
+PRODUCT_PACKAGES += \
+    android.hardware.boot@1.0-impl \
+    android.hardware.boot@1.0-service    
+    
 # Dependencies
 TARGET_RECOVERY_DEVICE_MODULES += \
     libion \
