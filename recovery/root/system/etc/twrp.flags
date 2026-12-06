@@ -28,6 +28,7 @@
 /prism_image	    emmc		/dev/block/bootdevice/by-name/prism		         flags=backup=1;flashimg=1;display="Prism Image"
 
 /mnt/vendor/persist ext4        /dev/block/bootdevice/by-name/persist            flags=fsflags=ro;display="Persist"
+/data               f2fs        /dev/block/bootdevice/by-name/userdata           flags=display="Data";storage;wipeingui;quota;fileencryption=ice
 
 #Auto-generated code by FOTA Portal
 /dtbo               emmc        /dev/block/bootdevice/by-name/dtbo               flags=backup=1;display="DTBO";flashimg=1
